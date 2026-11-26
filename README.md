@@ -12,7 +12,7 @@ One line, the printer's reply: the printer finally answers — "I have been list
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (175 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (178 characters, one line, deterministic).
 
 ---
 
